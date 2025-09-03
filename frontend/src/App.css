@@ -1,0 +1,58 @@
+.app-container {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.feedback-form {
+  max-width: 400px;
+  margin: auto;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.feedback-form h2 {
+  text-align: center;
+}
+
+.feedback-form label {
+  display: block;
+  margin-top: 10px;
+}
+
+.feedback-form select,
+.feedback-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.feedback-form button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: #e63946;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.feedback-form button:hover {
+  background: #d62828;
+}
+
+.dashboard {
+  margin-top: 30px;
+}
+
+.dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard th, .dashboard td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
